@@ -1,12 +1,11 @@
 # [프로젝트 이름]
 
-> AnatomyTOOL의 **Open 3D Man** 모델을 기반으로 제작된 [프로젝트 설명].
+> AnatomyTOOL의 **Open 3D Man** 모델을 기반으로 제작된
 
 ---
 
 ## 개요
-
-이 프로젝트는 [프로젝트 목적 및 기능 설명].
+.
 
 ---
 
@@ -25,17 +24,6 @@
 
 ## 설치 및 실행
 
-```bash
-# 저장소 클론
-git clone https://github.com/your-username/your-repo.git
-cd your-repo
-
-# 의존성 설치 (예시)
-npm install
-
-# 실행 (예시)
-npm start
-```
 
 ---
 
@@ -70,7 +58,7 @@ Open 3D Model은 아래 기관 해부학자들의 협업으로 제작되었습�
 
 ### 이 프로젝트
 
-- [본인 이름 / 팀명]
+
 
 ---
 
